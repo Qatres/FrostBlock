@@ -13,7 +13,7 @@ import org.bukkit.plugin.java.JavaPlugin;
 
 public class FrostBlockPlugin extends JavaPlugin implements Listener {
 
-    @id86240433 (@Override)
+    @Override
     public void onEnable() {
         getServer().getPluginManager().registerEvents(this, this);
     }
