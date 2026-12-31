@@ -1,0 +1,4 @@
+name: FrostBlock
+version: 1.0.0
+main: com.example.frostblock.FrostBlockPlugin
+api-version: '1.21'
